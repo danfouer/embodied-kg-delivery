@@ -369,6 +369,14 @@ LABEL_EN = {
     "五、人形机器人建模仿真平台（新增 3 类平台生态 + 实训平台建设方法论）": "V. Humanoid Robot Modeling and Simulation Platforms (3 New Platform-Ecosystem Entries + Lab-Building Methodology)",
     "六、认知架构 / 具身认知（今日无全新专著，权威著作目录与版本口径细化）": "VI. Cognitive Architecture / Embodied Cognition (No Fully New Monographs Today, Table-of-Contents and Edition Refinements)",
     "外部生态资源映射补充（2026-12-01 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-12-01 Collection)",
+    "2026-12-02 采集（关键词 6 组）": "2026-12-02 Collection (6 Keyword Groups)",
+    "一、具身智能新教材（新增 1 本高职通识教材 + 1 份行业白皮书 + 权威行业分析）": "I. New Embodied Intelligence Textbooks (1 New Vocational General-Education Textbook + 1 Industry White Paper + Authoritative Industry Analysis)",
+    "二、系统建模与仿真（新增 2 本 MATLAB 平台教材）": "II. System Modeling and Simulation (2 New MATLAB-Platform Textbooks)",
+    "三、平行智能 / ACP 方法（连续第十二日无新教材，论文全文与目录口径细化）": "III. Parallel Intelligence / ACP (No New Textbooks for the Twelfth Consecutive Day, Full-Text and Table-of-Contents Refinements)",
+    "四、数字孪生教育（新增 5 本教材，含首个 NX MCD 技能大赛参考书）": "IV. Digital Twin Education (5 New Textbooks, Including the First NX MCD Skills-Competition Reference Book)",
+    "五、人形机器人建模仿真平台（新增 1 份学会权威方法论长文 + 平台生态补充）": "V. Humanoid Robot Modeling and Simulation Platforms (1 New Authoritative Society Methodology Article + Platform-Ecosystem Supplements)",
+    "六、认知架构 / 具身认知（新增 1 本 Vernon 系列教材 + OUP 完整目录口径细化）": "VI. Cognitive Architecture / Embodied Cognition (1 New Vernon-Series Textbook + OUP Full Table-of-Contents Refinement)",
+    "外部生态资源映射补充（2026-12-02 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-12-02 Collection)",
 }
 
 
