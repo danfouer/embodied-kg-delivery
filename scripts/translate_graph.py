@@ -361,6 +361,14 @@ LABEL_EN = {
     "五、人形机器人建模仿真平台（版本口径更新 + 平台生态补充）": "V. Humanoid Robot Modeling and Simulation Platforms (Version Updates + Platform Ecosystem Supplements)",
     "六、认知架构 / 具身认知（新增 1 本英文开源教材 + 目录口径细化）": "VI. Cognitive Architecture / Embodied Cognition (1 New Open-Source English Textbook + Table-of-Contents Refinements)",
     "外部生态资源映射补充（2026-11-30 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-11-30 Collection)",
+    "2026-12-01 采集（关键词 6 组）": "2026-12-01 Collection (6 Keyword Groups)",
+    "一、具身智能新教材（新增 2 本工程/产教教材 + 出版口径核实）": "I. New Embodied Intelligence Textbooks (2 New Engineering/Industry-Education Textbooks + Publication Refinements)",
+    "二、系统建模与仿真（新增 1 本案例驱动教材 + 课程平台数据口径细化）": "II. System Modeling and Simulation (1 New Case-Driven Textbook + Course/Platform Data Refinements)",
+    "三、平行智能 / ACP 方法（新增 2 篇学报论文 + 1 条大会报告口径备案，连续第十一日无新教材）": "III. Parallel Intelligence / ACP (2 New Journal Papers + 1 Conference-Report Filing, No New Textbooks for the Eleventh Consecutive Day)",
+    "四、数字孪生教育（新增 2 个专业/课程案例，含首个水利方向）": "IV. Digital Twin Education (2 New Program/Course Cases, Including the First Water-Conservancy Track)",
+    "五、人形机器人建模仿真平台（新增 3 类平台生态 + 实训平台建设方法论）": "V. Humanoid Robot Modeling and Simulation Platforms (3 New Platform-Ecosystem Entries + Lab-Building Methodology)",
+    "六、认知架构 / 具身认知（今日无全新专著，权威著作目录与版本口径细化）": "VI. Cognitive Architecture / Embodied Cognition (No Fully New Monographs Today, Table-of-Contents and Edition Refinements)",
+    "外部生态资源映射补充（2026-12-01 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-12-01 Collection)",
 }
 
 
