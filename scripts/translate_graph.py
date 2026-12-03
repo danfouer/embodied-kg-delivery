@@ -385,6 +385,14 @@ LABEL_EN = {
     "五、人形机器人建模仿真平台（新增 NVIDIA GTC Berlin 系列发布 + 首个系统化「仿真评测层」+ 跨平台统一接口）": "V. Humanoid Robot Modeling and Simulation Platforms (New NVIDIA GTC Berlin Announcements + First Systematic Simulation-Evaluation Layer + Cross-Platform Unified Interface)",
     "六、认知架构 / 具身认知（新增 1 本英文认知科学权威教材 + 来源升格备案）": "VI. Cognitive Architecture / Embodied Cognition (1 New Authoritative English Cognitive-Science Textbook + Source-Upgrade Record)",
     "外部生态资源映射补充（2026-12-03 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-12-03 Collection)",
+    "2026-12-04 采集（关键词 6 组 + 补充 2 组）": "2026-12-04 Collection (6 Keyword Groups + 2 Supplementary Groups)",
+    "一、具身智能教材（新增 2 套产教教材体系建设动态 + 竞品布局口径细化）": "I. Embodied Intelligence Textbooks (2 New Industry-Education Textbook-System Developments + Competitor-Layout Refinements)",
+    "二、系统建模与仿真（新增 3 本交通/ABM/SysML v2 教材 + 2 条目录口径细化）": "II. System Modeling and Simulation (3 New Traffic/ABM/SysML v2 Textbooks + 2 Table-of-Contents Refinements)",
+    "三、平行智能 / ACP 方法（新增 1 篇跨界 Nature 子刊论文 + 讲座官方来源升格，连续第十四日无新教材）": "III. Parallel Intelligence / ACP (1 New Cross-Disciplinary Nature-Subjournal Paper + Official Source Upgrade for a Lecture, No New Textbooks for the Fourteenth Consecutive Day)",
+    "四、数字孪生教育（新增 2 个专业/课程建设案例 + 2 条来源升格口径细化）": "IV. Digital Twin Education (2 New Program/Course-Development Cases + 2 Source-Upgrade Refinements)",
+    "五、人形机器人建模仿真平台（今日无全新平台发布，仅选型边界口径备案）": "V. Humanoid Robot Modeling and Simulation Platforms (No Fully New Platform Releases Today, Only Selection-Boundary Filings)",
+    "六、认知架构 / 具身认知（新增 1 门国内通识课 + 2 门英文课程 + 1 条商业营销剔除）": "VI. Cognitive Architecture / Embodied Cognition (1 New Domestic General-Education Course + 2 English Courses + 1 Commercial-Marketing Exclusion)",
+    "外部生态资源映射补充（2026-12-04 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-12-04 Collection)",
 }
 
 
