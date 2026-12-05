@@ -393,6 +393,14 @@ LABEL_EN = {
     "五、人形机器人建模仿真平台（今日无全新平台发布，仅选型边界口径备案）": "V. Humanoid Robot Modeling and Simulation Platforms (No Fully New Platform Releases Today, Only Selection-Boundary Filings)",
     "六、认知架构 / 具身认知（新增 1 门国内通识课 + 2 门英文课程 + 1 条商业营销剔除）": "VI. Cognitive Architecture / Embodied Cognition (1 New Domestic General-Education Course + 2 English Courses + 1 Commercial-Marketing Exclusion)",
     "外部生态资源映射补充（2026-12-04 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-12-04 Collection)",
+    "2026-12-05 采集（关键词 6 组 + 补充 4 组）": "2026-12-05 Collection (6 Keyword Groups + 4 Supplementary Groups)",
+    "一、具身智能教材（新增 1 本贯通式通识新书 + 1 套动态教材建设方法论 + 2 条口径备案）": "I. Embodied Intelligence Textbooks (1 New Integrative General-Education Book + 1 Dynamic Textbook-Development Methodology + 2 Refinements)",
+    "二、系统建模与仿真（今日无全新教材，仅馆藏来源升格与目录口径细化）": "II. System Modeling and Simulation (No Fully New Textbooks Today, Only Library-Source Upgrades and Table-of-Contents Refinements)",
+    "三、平行智能 / ACP 方法（新增 1 条「平行出版 / 第三代出版」权威会议口径，连续第十五日无新教材）": "III. Parallel Intelligence / ACP (1 New Authoritative Conference Position on Parallel Publishing / Third-Generation Publishing, No New Textbooks for the Fifteenth Consecutive Day)",
+    "四、数字孪生教育（新增 1 条国家层面数字教材政策口径）": "IV. Digital Twin Education (1 New National-Level Digital-Textbook Policy Position)",
+    "五、人形机器人建模仿真平台（新增 4 个全新引擎/平台 + 1 项权威会议动态）": "V. Humanoid Robot Modeling and Simulation Platforms (4 New Engines/Platforms + 1 Authoritative Conference Development)",
+    "六、认知架构 / 具身认知（新增 1 本具身认知教育应用专著 + 2 条馆藏/书目口径升格）": "VI. Cognitive Architecture / Embodied Cognition (1 New Monograph on Embodied-Cognition Applications in Education + 2 Library/Bibliographic Source Upgrades)",
+    "外部生态资源映射补充（2026-12-05 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-12-05 Collection)",
 }
 
 
