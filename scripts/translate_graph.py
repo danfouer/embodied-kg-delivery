@@ -409,6 +409,14 @@ LABEL_EN = {
     "五、人形机器人仿真平台（3 个全新平台 + 行业专项 Benchmark 方法论）": "V. Humanoid Robot Simulation Platforms (3 Fully New Platforms + Domain-Specific Benchmark Methodology)",
     "六、认知架构 / 具身认知（无全新专著，来源升格与目录细化）": "VI. Cognitive Architecture / Embodied Cognition (No Fully New Monographs, Only Source Upgrades and Table-of-Contents Refinements)",
     "外部生态资源映射补充（2026-12-06 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-12-06 Collection)",
+    "2026-12-07 采集（关键词 6 组 + 补充 6 组）": "2026-12-07 Collection (6 Keyword Groups + 6 Supplementary Groups)",
+    "一、具身智能教材（1 本全新教材 + 2 条官方书讯口径细化）": "I. Embodied Intelligence Textbooks (1 Fully New Textbook + 2 Official-Book-News Refinements)",
+    "二、系统建模与仿真（1 本全新教材：ns-3 离散事件网络仿真工具线）": "II. System Modeling and Simulation (1 Fully New Textbook: ns-3 Discrete-Event Network Simulation Toolchain)",
+    "三、平行智能 ACP（连续多日无新教材，新增 1 篇「六问」批判性验证框架长文）": "III. Parallel Intelligence / ACP (No New Textbooks for Consecutive Days, 1 New Critical Six-Question Validation-Framework Article)",
+    "四、数字孪生教育（2 个全新教材/专业案例 + 3 条口径细化 + 1 条剔除）": "IV. Digital Twin Education (2 Fully New Textbook/Program Cases + 3 Refinements + 1 Exclusion)",
+    "五、人形机器人仿真平台（1 个全新开源训练包 + 1 项平台生态动态 + 1 条发布口径细化）": "V. Humanoid Robot Simulation Platforms (1 Fully New Open-Source Training Package + 1 Platform-Ecosystem Development + 1 Release Refinement)",
+    "六、认知架构 / 具身认知（无全新专著，前言原文与馆藏来源升格）": "VI. Cognitive Architecture / Embodied Cognition (No Fully New Monographs, Preface-Text and Library-Source Upgrades)",
+    "外部生态资源映射补充（2026-12-07 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-12-07 Collection)",
 }
 
 
