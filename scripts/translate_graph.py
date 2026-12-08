@@ -425,6 +425,14 @@ LABEL_EN = {
     "五、人形机器人仿真平台（1 个开源人形生态汇总 + Genie Sim 升级版 + 1 个国产引擎 + 2 条口径细化）": "V. Humanoid Robot Simulation Platforms (1 Open-Source Humanoid Ecosystem Index + Genie Sim Upgrade + 1 Domestic Engine + 2 Refinements)",
     "六、认知架构 / 具身认知（1 本通识读物新入库 + 1 条目录口径细化）": "VI. Cognitive Architecture / Embodied Cognition (1 New General-Education Reader + 1 Table-of-Contents Refinement)",
     "外部生态资源映射补充（2026-12-08 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-12-08 Collection)",
+    "2026-12-09 采集（关键词 6 组 + 补充 4 组）": "2026-12-09 Collection (6 Keyword Groups + 4 Supplementary Groups)",
+    "一、具身智能教材（2 本全新教材 + 1 条目录口径细化）": "I. Embodied Intelligence Textbooks (2 Fully New Textbooks + 1 Table-of-Contents Refinement)",
+    "二、系统建模与仿真（2 门全新国家平台课程 + 1 条课程数据更新）": "II. System Modeling and Simulation (2 Fully New National-Platform Courses + 1 Course-Data Update)",
+    "三、平行智能 ACP（连续多日无新教材/新论文，仅已入库词条与广告剔除）": "III. Parallel Intelligence / ACP (No New Textbooks or Papers for Consecutive Days, Only Cataloged Entries and Ad Exclusions)",
+    "四、数字孪生教育（1 个全新「AI+数字孪生」微专业案例 + 3 条课程运行数据更新）": "IV. Digital Twin Education (1 Fully New AI+Digital-Twin Micro-Major Case + 3 Course Operational-Data Updates)",
+    "五、人形机器人仿真平台（5 份 2026 权威白皮书/产业报告 + 1 条平台来源升格）": "V. Humanoid Robot Simulation Platforms (5 Authoritative 2026 White Papers / Industry Reports + 1 Platform Source Upgrade)",
+    "六、具身认知 / 认知架构（无全新专著，2 条馆藏来源升格）": "VI. Embodied Cognition / Cognitive Architecture (No Fully New Monographs, 2 Library-Source Upgrades)",
+    "外部生态资源映射补充（2026-12-09 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-12-09 Collection)",
 }
 
 
