@@ -433,6 +433,14 @@ LABEL_EN = {
     "五、人形机器人仿真平台（5 份 2026 权威白皮书/产业报告 + 1 条平台来源升格）": "V. Humanoid Robot Simulation Platforms (5 Authoritative 2026 White Papers / Industry Reports + 1 Platform Source Upgrade)",
     "六、具身认知 / 认知架构（无全新专著，2 条馆藏来源升格）": "VI. Embodied Cognition / Cognitive Architecture (No Fully New Monographs, 2 Library-Source Upgrades)",
     "外部生态资源映射补充（2026-12-09 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-12-09 Collection)",
+    "2026-12-10 采集（关键词 6 组 + 补充 2 组）": "2026-12-10 Collection (6 Keyword Groups + 2 Supplementary Groups)",
+    "一、具身智能教材（无全新教材，1 条签约动态 + 3 条目录/来源口径细化）": "I. Embodied Intelligence Textbooks (No Fully New Textbooks, 1 Signing Development + 3 Table-of-Contents/Source Refinements)",
+    "二、系统建模与仿真（2 本全新教材 + 1 条 ISBN 核实结算 + 2 条目录口径细化）": "II. System Modeling and Simulation (2 Fully New Textbooks + 1 ISBN-Verification Settlement + 2 Table-of-Contents Refinements)",
+    "三、平行智能 ACP（新增 1 篇「场景工程」权威长文 + 1 条讲座官方细节补充，教材数仍为 0）": "III. Parallel Intelligence / ACP (1 New Authoritative Article on Scenario Engineering + 1 Official Lecture-Detail Supplement, Textbook Count Still 0)",
+    "四、数字孪生教育（无全新案例，4 条官方来源升格 + 实训链路细节）": "IV. Digital Twin Education (No Fully New Cases, 4 Official-Source Upgrades + Practical-Training-Link Details)",
+    "五、人形机器人仿真平台（重磅全新 GS-Playground：RSS 2026 + 并行 LiDAR 仿真 + 1 条平台口径细化）": "V. Humanoid Robot Simulation Platforms (Major New GS-Playground: RSS 2026 + Parallel LiDAR Simulation + 1 Platform Refinement)",
+    "六、具身认知 / 认知架构（无全新专著，1 条目录细节备案 + 1 条馆藏升格 + 1 条剔除）": "VI. Embodied Cognition / Cognitive Architecture (No Fully New Monographs, 1 Table-of-Contents Filing + 1 Library-Source Upgrade + 1 Exclusion)",
+    "外部生态资源映射补充（2026-12-10 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-12-10 Collection)",
 }
 
 
