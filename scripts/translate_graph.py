@@ -441,6 +441,14 @@ LABEL_EN = {
     "五、人形机器人仿真平台（重磅全新 GS-Playground：RSS 2026 + 并行 LiDAR 仿真 + 1 条平台口径细化）": "V. Humanoid Robot Simulation Platforms (Major New GS-Playground: RSS 2026 + Parallel LiDAR Simulation + 1 Platform Refinement)",
     "六、具身认知 / 认知架构（无全新专著，1 条目录细节备案 + 1 条馆藏升格 + 1 条剔除）": "VI. Embodied Cognition / Cognitive Architecture (No Fully New Monographs, 1 Table-of-Contents Filing + 1 Library-Source Upgrade + 1 Exclusion)",
     "外部生态资源映射补充（2026-12-10 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-12-10 Collection)",
+    "2026-12-13 采集（关键词 6 组 + 补充 5 组）": "2026-12-13 Collection (6 Keyword Groups + 5 Supplementary Groups)",
+    "一、具身智能教材（2 本全新教材/专著 + 1 本通识候选 + 1 条同名著辨析结算 + 1 条通识备案）": "I. Embodied Intelligence Textbooks (2 Fully New Textbooks/Monographs + 1 General-Education Candidate + 1 Same-Title Disambiguation Settlement + 1 General-Education Filing)",
+    "二、系统建模与仿真（1 本全新交通系统教材 + 已入库课程口径不重述）": "II. System Modeling and Simulation (1 Fully New Transportation-Systems Textbook + No Restatement of Cataloged Courses)",
+    "三、平行智能 ACP（新增 1 篇「平行认知战」论文 + 1 条期刊态势备案，教材数仍为 0）": "III. Parallel Intelligence / ACP (1 New Parallel Cognitive Warfare Paper + 1 Journal-Landscape Filing, Textbook Count Still 0)",
+    "四、数字孪生教育（1 本全新教材 + 1 条通识备案 + 3 条课程运行数据更新）": "IV. Digital Twin Education (1 Fully New Textbook + 1 General-Education Filing + 3 Course Operational-Data Updates)",
+    "五、人形机器人仿真平台（2 个全新开源框架 + 1 份分层工具链权威长文 + 1 条版本口径待核）": "V. Humanoid Robot Simulation Platforms (2 Fully New Open-Source Frameworks + 1 Authoritative Layered-Toolchain Article + 1 Version-Record Pending Verification)",
+    "六、具身认知 / 认知架构（1 本全新专著 + 1 本权威新书备案 + 2 条来源升格/候选备案）": "VI. Embodied Cognition / Cognitive Architecture (1 Fully New Monograph + 1 Authoritative New-Book Filing + 2 Source-Upgrade/Candidate Filings)",
+    "外部生态资源映射补充（2026-12-13 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-12-13 Collection)",
 }
 
 
