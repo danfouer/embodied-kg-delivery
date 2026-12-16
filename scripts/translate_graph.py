@@ -473,6 +473,15 @@ LABEL_EN = {
     "五、人形机器人仿真平台（2 套全新 R2S2R 全链路系统 + 1 个开源遥操作框架 + 1 条备案）": "V. Humanoid Robot Simulation Platforms (2 Fully New End-to-End R2S2R Systems + 1 Open-Source Teleoperation Framework + 1 Filing)",
     "六、具身认知 / 认知架构（1 本全新英文权威工具书 + 1 条备案）": "VI. Embodied Cognition / Cognitive Architecture (1 Fully New Authoritative English Reference Book + 1 Filing)",
     "外部生态资源映射补充（2026-12-16 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-12-16 Collection)",
+    "2026-12-17 采集（关键词 6 组 + 补充 3 组）": "2026-12-17 Collection (6 Keyword Groups + 3 Supplementary Groups)",
+    "一、具身智能教材（1 本全新中文教材 + 1 本全新英文专著 + 2 条来源升格）": "I. Embodied Intelligence Textbooks (1 Fully New Chinese Textbook + 1 Fully New English Monograph + 2 Source Upgrades)",
+    "二、系统建模与仿真（2 本全新教材 + 1 条来源升格）": "II. System Modeling and Simulation (2 Fully New Textbooks + 1 Source Upgrade)",
+    "三、平行智能 ACP（1 篇全新 K-12 教学学报论文 + 2 条权威来源升格，教材数仍为 0）": "III. Parallel Intelligence / ACP (1 Fully New K-12 Teaching Journal Paper + 2 Authoritative Source Upgrades, Textbook Count Still 0)",
+    "四、数字孪生教育（3 本全新教材 + 1 条 ISBN 口径升格 + 1 条国家政策口径）": "IV. Digital Twin Education (3 Fully New Textbooks + 1 ISBN-Record Upgrade + 1 National Policy Entry)",
+    "五、人形机器人仿真平台（1 个全栈开源运控框架 + 1 份白皮书级工程长文 + 3 条平台/生态更新）": "V. Humanoid Robot Simulation Platforms (1 Full-Stack Open-Source Motion-Control Framework + 1 White-Paper-Level Engineering Article + 3 Platform/Ecosystem Updates)",
+    "六、具身认知 / 认知架构（1 本全新 MIT Press 权威专著 + 2 条来源升格）": "VI. Embodied Cognition / Cognitive Architecture (1 Fully New Authoritative MIT Press Monograph + 2 Source Upgrades)",
+    "七、赛事与生态权威动态（CICC 2026 第二届具身智能系统及应用大会，新增独立节）": "VII. Authoritative Competition and Ecosystem Developments (CICC 2026 2nd Embodied Intelligence Systems and Applications Conference, New Dedicated Section)",
+    "外部生态资源映射补充（2026-12-17 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-12-17 Collection)",
 }
 
 
