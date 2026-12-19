@@ -498,6 +498,14 @@ LABEL_EN = {
     "五、人形机器人仿真平台（2 个全新开源资源 + 2 条来源升格）": "V. Humanoid Robot Simulation Platforms (2 Fully New Open-Source Resources + 2 Source Upgrades)",
     "六、具身认知 / 认知架构（无全新专著，3 条多书商来源升格）": "VI. Embodied Cognition / Cognitive Architecture (No Fully New Monographs, 3 Multi-Bookseller Source Upgrades)",
     "外部生态资源映射补充（2026-12-19 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-12-19 Collection)",
+    "2026-12-20 采集（关键词 6 组 + 补充 4 组）": "2026-12-20 Collection (6 Keyword Groups + 4 Supplementary Groups)",
+    "一、具身智能教材（2 本全新教材 + 1 本候选升格 + 2 条通识备案）": "I. Embodied Intelligence Textbooks (2 Fully New Textbooks + 1 Candidate Upgrade + 2 General-Education Filings)",
+    "二、系统建模与仿真（无全新教材，7 条重复命中说明）": "II. System Modeling and Simulation (No Fully New Textbooks, 7 Duplicate-Hit Notes)",
+    "三、平行智能 ACP（1 篇全新论文 + 教材数仍为 0）": "III. Parallel Intelligence / ACP (1 Fully New Paper + Textbook Count Still 0)",
+    "四、数字孪生教育（无全新案例，重复命中说明）": "IV. Digital Twin Education (No Fully New Cases, Duplicate-Hit Note)",
+    "五、人形机器人仿真平台（2 个全新评测/模型 + 4 条权威来源升格）": "V. Humanoid Robot Simulation Platforms (2 Fully New Evaluations/Models + 4 Authoritative-Source Upgrades)",
+    "六、具身认知 / 认知架构（3 本全新中文教材/专著 + 重复命中说明）": "VI. Embodied Cognition / Cognitive Architecture (3 Fully New Chinese Textbooks/Monographs + Duplicate-Hit Note)",
+    "外部生态资源映射补充（2026-12-20 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-12-20 Collection)",
 }
 
 
