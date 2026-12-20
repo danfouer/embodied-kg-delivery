@@ -1,6 +1,6 @@
 # Document index audit
 
-Snapshot 2026-12-20. The graph includes 21 documents, 542 headings, 542 containment links and 4 document references. The two languages share all 563 node IDs and 546 edges.
+Snapshot 2026-12-20. The graph includes 24 documents, 573 headings, 573 containment links and 4 document references. The two languages share all 597 node IDs and 577 edges.
 
 Use the capability terminal to inspect training tasks, assessment rules and supporting materials.
 
@@ -11,6 +11,7 @@ Use the capability terminal to inspect training tasks, assessment rules and supp
 | Capability Graph Design - Ontology Structure Centered on Capability.md | 15 |
 | Reorganization Principles and Usage Guide.md | 7 |
 | IVFC2026 China Intelligent Vehicle Future Challenge.md | 8 |
+| National College Student Intelligent Car Competition.md | 9 |
 | Ant Lingbo Embodied Large Model Challenge.md | 12 |
 | AI 101 and Deep Learning Resource Mapping.md | 32 |
 | Introduction to Artificial Intelligence.md | 14 |
@@ -24,6 +25,8 @@ Use the capability terminal to inspect training tasks, assessment rules and supp
 | Programming Fundamentals for Embodied AI.md | 22 |
 | MECE Competency Framework Overview.md | 15 |
 | IVFC2026 Competition Knowledge Mapping.md | 35 |
+| National College Student Intelligent Car Competition_Resource Scan Evidence Index.md | 11 |
+| National College Student Intelligent Car Competition Knowledge Mapping.md | 14 |
 | New Competition Extension Interface.md | 11 |
 | Capability training and assessment.md | 30 |
 | Lingbo Competition Knowledge Mapping.md | 37 |
