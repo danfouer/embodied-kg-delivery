@@ -54,7 +54,7 @@ python query.py --en search robot  # 英文标签搜索，node_id 与中文一�
 | `hyperedges` | 超边列表（当前为空） |
 | `graph` | 元信息（`schema_version`、`graphify_version`） |
 
-**当前规模**：259 节点（19 个 page + 240 个 heading）、240 条边（随每日素材收集持续增长）。英文图谱 `graph.en.json` 与中文图谱 id/拓扑完全一致。
+当前规模见 [图谱审计报告](GRAPH_REPORT.md)。运行 `python query.py stats` 可核对本地数据。中英图谱的节点 ID 和拓扑相同。
 
 ### 节点字段
 
@@ -67,7 +67,7 @@ python query.py --en search robot  # 英文标签搜索，node_id 与中文一�
 ### 边字段
 
 - `source` / `target`：起点 / 终点节点 id。
-- `relation`：关系类型。**当前全部为 `contains`**（文档结构级关系，表示父节点包含子节点；图谱构建时以 AST 结构提取为主，语义级关系未纳入最终图谱）。
+- `relation` 区分文档包含关系 `contains` 和显式文档引用 `references`。
 - `confidence` / `confidence_score`：提取置信度。
 - `weight`：边权重。
 
@@ -96,7 +96,7 @@ python query.py source <node_id>       # 回溯节点对应的原文小节
 
 1. **图谱是结构化索引，正文在语料里**：graph.json 的节点不存正文，正文在 `knowledge-base/` 的 markdown 中。agent 需要原文内容时，务必用节点的 `source_file + source_location` 回溯，不要假设节点自带内容。
 2. **建议先读 GRAPH_REPORT.md**：其中给出社区划分、God Nodes（高连接度枢纽节点）与建议查询问题，可作为理解图谱结构的入口。
-3. **边关系现状**：当前边均为 `contains` 结构关系，不是语义关系。做路径推理时按「包含/归属」理解，不要按语义相似理解。
+3. 解释文档路径时区分包含和引用。训练任务和资源可回溯到两篇映射文档。
 4. **数据为静态快照**：图谱构建于 2026-11-17（graphify 0.9.111）。若语料后续更新，需重新执行构建流程生成新 graph.json 后重新交付。
 
 ## 六、重新构建（可选）

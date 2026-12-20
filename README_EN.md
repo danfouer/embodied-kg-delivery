@@ -58,7 +58,7 @@ Standard graph JSON with the following keys:
 | `hyperedges` | Hyperedge list (currently empty) |
 | `graph` | Metadata (`schema_version`, `graphify_version`) |
 
-**Current scale**: 259 nodes (19 pages + 240 headings), 240 edges (grows with the daily material collection). `graph.en.json` shares identical node ids and topology with the Chinese graph.
+See the [graph report](GRAPH_REPORT_EN.md) or run `python query.py stats` for the current counts. Chinese and English graphs share identifiers and topology.
 
 ### Node Fields
 
@@ -71,7 +71,7 @@ Standard graph JSON with the following keys:
 ### Edge Fields
 
 - `source` / `target`: Source / target node id.
-- `relation`: Relation type. **Currently all `contains`** (document-structure relation meaning parent contains child; extraction was AST-structure based, semantic relations were not included in the final graph).
+- `relation` distinguishes section containment (`contains`) from document citations (`references`).
 - `confidence` / `confidence_score`: Extraction confidence.
 - `weight`: Edge weight.
 
@@ -100,7 +100,7 @@ python query.py source <node_id>       # Trace back to the original text section
 
 1. **The graph is a structured index; the text lives in the corpus**: Nodes in `graph.json` do not store text. Use a node's `source_file + source_location` to trace back to the original Markdown — do not assume nodes carry content.
 2. **Read `GRAPH_REPORT_EN.md` first**: It gives community structure, God Nodes (high-degree hubs) and suggested questions — a good entry point for understanding the graph.
-3. **Edge relations today**: All edges are `contains` structure relations, not semantic ones. Interpret paths as "containing/belonging to", not semantic similarity.
+3. Interpret each step as containment or an explicit reference. Open the training and resource guides for the actual teaching activities.
 4. **Static snapshot**: The graph was built on 2026-11-17 (graphify 0.9.111). If the corpus is updated later, rebuild `graph.json` and re-deliver.
 
 ## 6. Rebuilding (Optional)

@@ -20,3 +20,10 @@ The corpus under `knowledge-base/` is written in Chinese. This index gives every
 | 12 | `04-赛事知识映射/IVFC2026赛事知识映射.md` | IVFC2026 Competition-Competency-Knowledge Mapping | Maps each IVFC2026 competency item to the knowledge modules and source textbooks needed, organized by the "practice first, learn later" path. |
 | 13 | `04-赛事知识映射/蚂蚁灵波赛事知识映射.md` | Lingbo Competition-Competency-Knowledge Mapping | Maps Lingbo competition/competency items — including the final-stage supplemental mapping — to source textbook modules, covering real-robot tasks, four Sim-to-Real gaps and training acceleration. |
 | 14 | `04-赛事知识映射/新赛事扩展接口.md` | New Competition Extension Interface | Five-step procedure to add a new competition (register objectives -> assess domains -> build mapping -> add modules -> rebuild graph) while keeping the MECE structure and the existing graph intact. |
+| 15 | `00-总纲/知识图谱使用案例-IVFC2026参赛路径.md` | Knowledge Graph Usage Case - IVFC2026 Participation Path | Walkthrough of IVFC2026 objectives, scoring and resources. |
+| 16 | `00-总纲/知识图谱使用案例-蚂蚁灵波参赛路径.md` | Knowledge Graph Usage Case - Ant LingBot Participation Path | Walkthrough of Lingbo training, evaluation and sim-to-real challenges. |
+| 17 | `00-总纲/能力图谱设计-以能力为中枢的本体结构.md` | Capability Graph Design - Ontology Structure Centered on Capability | Entity types, provenance, relationship directions and the competency-centred design. |
+| 18 | `02-教材精华/AI101与深度学习资源映射.md` | AI 101 and Deep Learning Resource Mapping | Six textbooks, twelve recorded sessions and eight groups of papers and implementations mapped to competencies. |
+| 19 | `02-教材精华/具身智能专业导论方法论与赛事指导价值评估.md` | Methodology Assessment of the Embodied-AI Introductory Textbook and Its Guiding Value for Competitions | Teaching methods and how to use them for competition preparation. |
+| 20 | `02-教材精华/教材建设动态素材追踪.md` | Textbook Development Material Tracker | Dated teaching resources and a rolling research backlog. |
+| 21 | `04-赛事知识映射/能力训练与评价.md` | Capability training and assessment | Twenty-five practice cases with reproducible lab protocols, teaching thresholds, and review criteria. |
