@@ -650,6 +650,14 @@ LABEL_EN = {
     "训练案例与评价指标建议": "Suggested Training Cases and Evaluation Metrics",
     "证据与业务确认": "Evidence and Business Confirmation",
     "雾境驰援": "Fog Rescue",
+    "2026-12-28 采集（关键词 6 组 + 补充 6 组）": "2026-12-28 Collection (6 Keyword Groups + 6 Supplementary Groups)",
+    "一、具身智能教材（3 门全新开源课程/互动教材 + 1 条运行数据更新）": "I. Embodied Intelligence Textbooks (3 Fully New Open-Source Courses/Interactive Textbooks + 1 Usage Data Update)",
+    "二、系统建模与仿真（无全新教材/课程，重复命中如实标注）": "II. System Modeling and Simulation (No Fully New Textbooks/Courses, Duplicates Noted Honestly)",
+    "三、平行智能 ACP（无全新 ACP 教材，教材数仍为 0；1 篇相邻领域论文备案 + 1 条一手发言口径升格）": "III. Parallel Intelligence and ACP (No Fully New ACP Textbooks, Textbook Count Still 0; 1 Adjacent-Field Paper Filing + 1 First-Hand Speech Source Upgrade)",
+    "四、数字孪生教育（1 本全新中文教材 + 2 本全新 2026-12 英文垂直专著 + 1 条 ISBN 口径核实）": "IV. Digital Twin Education (1 Fully New Chinese Textbook + 2 Fully New December 2026 English Vertical Monographs + 1 ISBN Verification)",
+    "五、人形机器人建模仿真与仿真平台（2 个全新 2026-12 评测基准 + 1 个统一对标评测框架 + 1 条课程化平台备案）": "V. Humanoid Robot Modeling, Simulation and Platforms (2 Fully New December 2026 Evaluation Benchmarks + 1 Unified Comparative Evaluation Framework + 1 Course-Platform Filing)",
+    "六、具身认知 / 认知架构（1 项权威认知架构体系 + 2 篇认知科学/范式反思论文 + 2 篇分层架构预印本）": "VI. Embodied Cognition / Cognitive Architecture (1 Authoritative Cognitive Architecture System + 2 Cognitive Science / Paradigm Reflection Papers + 2 Layered-Architecture Preprints)",
+    "外部生态资源映射补充（2026-12-28 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-12-28 Collection)",
 }
 
 
