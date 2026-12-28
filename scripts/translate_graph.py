@@ -658,6 +658,14 @@ LABEL_EN = {
     "五、人形机器人建模仿真与仿真平台（2 个全新 2026-12 评测基准 + 1 个统一对标评测框架 + 1 条课程化平台备案）": "V. Humanoid Robot Modeling, Simulation and Platforms (2 Fully New December 2026 Evaluation Benchmarks + 1 Unified Comparative Evaluation Framework + 1 Course-Platform Filing)",
     "六、具身认知 / 认知架构（1 项权威认知架构体系 + 2 篇认知科学/范式反思论文 + 2 篇分层架构预印本）": "VI. Embodied Cognition / Cognitive Architecture (1 Authoritative Cognitive Architecture System + 2 Cognitive Science / Paradigm Reflection Papers + 2 Layered-Architecture Preprints)",
     "外部生态资源映射补充（2026-12-28 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-12-28 Collection)",
+    "2026-12-29 采集（关键词 6 组 + 补充 6 组）": "2026-12-29 Collection (6 Keyword Groups + 6 Supplementary Groups)",
+    "一、具身智能教材（2 本全新 2026-12 教材）": "I. Embodied Intelligence Textbooks (2 Fully New December 2026 Textbooks)",
+    "二、系统建模与仿真（3 本全新 2026-12 垂直建模仿真教材 + 1 条馆藏来源升格）": "II. System Modeling and Simulation (3 Fully New December 2026 Vertical Simulation Textbooks + 1 Library Source Upgrade)",
+    "三、平行智能 ACP（无全新教材与专门论文，如实标注 0 新增）": "III. Parallel Intelligence and ACP (No Fully New Textbooks or Dedicated Papers, 0 New Honestly Noted)",
+    "四、数字孪生教育（2 本全新教材 + 1 门全新智慧树课程 + 1 项规划教材立项 + 1 条知识图谱课程开发模式 + 2 条国际 DT 教育试验台备案）": "IV. Digital Twin Education (2 Fully New Textbooks + 1 New Zhihuishu Course + 1 Planned Textbook Project + 1 Knowledge-Graph Curriculum Development Model + 2 International DT Education Testbed Filings)",
+    "五、人形机器人建模仿真与仿真平台（4 个全新 2026-12 arXiv 基准/框架 + 1 条平台全链路口径升格）": "V. Humanoid Robot Modeling, Simulation and Platforms (4 Fully New December 2026 arXiv Benchmarks/Frameworks + 1 Platform Full-Pipeline Source Upgrade)",
+    "六、具身认知 / 认知架构（1 本全新 2026-12-28 英文专著 + 3 篇认知架构预印本 + 1 条开放获取来源升格）": "VI. Embodied Cognition / Cognitive Architecture (1 Fully New December 28, 2026 English Monograph + 3 Cognitive Architecture Preprints + 1 Open-Access Source Upgrade)",
+    "外部生态资源映射补充（2026-12-29 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-12-29 Collection)",
 }
 
 
