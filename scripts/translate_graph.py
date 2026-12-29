@@ -666,6 +666,14 @@ LABEL_EN = {
     "五、人形机器人建模仿真与仿真平台（4 个全新 2026-12 arXiv 基准/框架 + 1 条平台全链路口径升格）": "V. Humanoid Robot Modeling, Simulation and Platforms (4 Fully New December 2026 arXiv Benchmarks/Frameworks + 1 Platform Full-Pipeline Source Upgrade)",
     "六、具身认知 / 认知架构（1 本全新 2026-12-28 英文专著 + 3 篇认知架构预印本 + 1 条开放获取来源升格）": "VI. Embodied Cognition / Cognitive Architecture (1 Fully New December 28, 2026 English Monograph + 3 Cognitive Architecture Preprints + 1 Open-Access Source Upgrade)",
     "外部生态资源映射补充（2026-12-29 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-12-29 Collection)",
+    "2026-12-30 采集（关键词 6 组 + 补充 6 组）": "2026-12-30 Collection (6 Keyword Groups + 6 Supplementary Groups)",
+    "一、具身智能教材（1 本全新 2026-12-29 实操型主教材 + 1 本英文系统工程专著 + 1 条候选来源升格）": "I. Embodied Intelligence Textbooks (1 Fully New December 29, 2026 Hands-On Main Textbook + 1 English Systems Engineering Monograph + 1 Candidate Source Upgrade)",
+    "二、系统建模与仿真（3 本全新教材：系统动力学 / 国产商用 EDA / MBSE 架构设计）": "II. System Modeling and Simulation (3 Fully New Textbooks: System Dynamics / Domestic Commercial EDA / MBSE Architecture Design)",
+    "四、数字孪生教育（1 个全新校企共建微专业 + 1 条课程运行数据更新）": "IV. Digital Twin Education (1 Fully New University-Enterprise Micro-Major + 1 Course Operation Data Update)",
+    "五、人形机器人建模仿真与仿真平台（1 个重磅全新数据生产平台 + 5 个开源生态项目 + 2 条方法论备案）": "V. Humanoid Robot Modeling, Simulation and Platforms (1 Major Fully New Data Production Platform + 5 Open-Source Ecosystem Projects + 2 Methodology Filings)",
+    "六、具身认知 / 认知架构（无全新专著，2 条权威来源升格 + 1 条官方目录升格）": "VI. Embodied Cognition / Cognitive Architecture (No Fully New Monographs, 2 Authoritative Source Upgrades + 1 Official Table-of-Contents Upgrade)",
+    "七、课程与学习路径资源（1 条书章级前置关系路线图备案）": "VII. Curriculum and Learning Path Resources (1 Chapter-Level Prerequisite-Graph Roadmap Filing)",
+    "外部生态资源映射补充（2026-12-30 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-12-30 Collection)",
 }
 
 
