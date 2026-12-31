@@ -682,6 +682,14 @@ LABEL_EN = {
     "五、人形机器人建模仿真与仿真平台（1 个全新大规模基准）": "V. Humanoid Robot Modeling, Simulation and Platforms (1 Fully New Large-Scale Benchmark)",
     "六、认知架构 / 具身认知（1 本全新英文专著 + 1 条官方目录口径）": "VI. Embodied Cognition / Cognitive Architecture (1 Fully New English Monograph + 1 Official Table-of-Contents Verification)",
     "外部生态资源映射补充（2026-12-31 素材采集）": "Supplementary External Ecosystem Resource Mapping (2026-12-31 Collection)",
+    "2027-01-01 采集（关键词 6 组 + 补充 6 组）": "2027-01-01 Collection (6 Keyword Groups + 6 Supplementary Groups)",
+    "一、具身智能教材（1 本全新 2027-01 图解教材 + 1 本 forthcoming 英文教材）": "I. Embodied Intelligence Textbooks (1 New January 2027 Illustrated Textbook + 1 Forthcoming English Textbook)",
+    "二、系统建模与仿真（1 本全新国产工业软件教材）": "II. System Modeling and Simulation (1 New Domestic Industrial Software Textbook)",
+    "三、平行智能 ACP（1 篇全新教育应用论文，ACP 教材数仍为 0）": "III. Parallel Intelligence and ACP (1 New Educational Application Paper; ACP Textbook Count Still 0)",
+    "四、数字孪生教育（1 项全新规划教材建设案例）": "IV. Digital Twin Education (1 New Planned Textbook Development Case)",
+    "五、人形机器人建模仿真与仿真平台（1 项国家标准 + 1 个平台版本更新）": "V. Humanoid Robot Modeling, Simulation and Platforms (1 National Standard + 1 Platform Version Update)",
+    "六、认知架构 / 具身认知（无全新专著或课程）": "VI. Cognitive Architecture / Embodied Cognition (No New Monographs or Courses)",
+    "外部生态资源映射补充（2027-01-01 素材采集）": "Supplementary External Ecosystem Resource Mapping (2027-01-01 Collection)",
 }
 
 
